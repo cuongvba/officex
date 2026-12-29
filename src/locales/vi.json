@@ -1,0 +1,106 @@
+{
+  "brand": "Free Office Lite",
+  "subtitle": "Đọc Khoa Học & Dịch LaTeX Siêu Nhẹ",
+  "modes": {
+    "split": "Soạn & Xem",
+    "reader": "Đọc",
+    "translate": "Dịch LaTeX",
+    "sheet": "Bảng Tính"
+  },
+  "actions": {
+    "open": "Mở file",
+    "openDriveUri": "Drive / URI",
+    "opening": "Đang mở...",
+    "sample": "Bài mẫu KH",
+    "autoFix": "Sửa LaTeX",
+    "normalizeIso": "Chuẩn hóa GDocs/ISO",
+    "normalizeIsoHint": "Tự động giải mã LaTeX xuất từ Google Docs (\\$...\\$), sửa chỉ số dưới, chuyển bảng CSV & khối mã Python",
+    "export": "Xuất file",
+    "exportDocx": "Word (.docx)",
+    "exportTex": "LaTeX (.tex)",
+    "exportMd": "Markdown (.md)",
+    "printPdf": "In / Lưu PDF",
+    "fullStudio": "Studio Đầy Đủ",
+    "copy": "Sao chép",
+    "copied": "Đã chép!",
+    "applyToDoc": "Áp dụng vào tài liệu"
+  },
+  "stats": {
+    "words": "từ",
+    "formulas": "công thức",
+    "issues": "lỗi",
+    "clean": "LaTeX Chuẩn",
+    "saved": "Đã lưu"
+  },
+  "editor": {
+    "sourceHeader": "Mã nguồn LaTeX / Markdown",
+    "previewHeader": "Xem trước KaTeX trực tiếp (bấm công thức để sao chép)",
+    "placeholder": "Nhập Markdown hoặc LaTeX ($...$, $$...$$, \\begin{theorem}...) hoặc mở file .docx / .pdf / .tex..."
+  },
+  "reader": {
+    "outline": "Mục lục & Công thức",
+    "noOutline": "Thêm tiêu đề (#) hoặc công thức ($$) để hiện mục lục điều hướng.",
+    "listen": "Nghe đọc (Cả Toán)",
+    "stop": "Dừng đọc",
+    "themes": {
+      "light": "Giấy trắng",
+      "sepia": "Vàng dịu",
+      "dark": "Ban đêm"
+    },
+    "clickHint": "Mẹo: Nhấn vào bất kỳ công thức nào để sao chép mã LaTeX gốc."
+  },
+  "translator": {
+    "title": "Dịch Thuật Khoa Học Bảo Toàn 100% LaTeX",
+    "targetLang": "Ngôn ngữ đích",
+    "style": "Phong cách dịch",
+    "styles": {
+      "academic": "Học thuật chuẩn xác",
+      "bilingual": "Song ngữ từng đoạn",
+      "student": "Giải thích dễ hiểu"
+    },
+    "translateBtn": "Dịch An Toàn LaTeX",
+    "translating": "Đang dịch bảo toàn...",
+    "copyShielded": "Chép bản khóa LaTeX (0 Credit)",
+    "pasteRestore": "Khôi phục LaTeX từ Clipboard",
+    "integrity": "Toàn vẹn LaTeX",
+    "originalPane": "Văn bản gốc",
+    "translatedPane": "Bản dịch khoa học",
+    "emptyHint": "Nhấn 'Dịch An Toàn LaTeX' để dịch mượt mà văn bản trong khi khóa chặt 100% công thức toán/lý/hóa.",
+    "offlineNotice": "AI tạm thời bận. Dùng 'Chép bản khóa LaTeX (0 Credit)' để dịch ở bất kỳ đâu rồi bấm 'Khôi phục LaTeX'!"
+  },
+  "sheet": {
+    "notice": "Bảng tính siêu nhẹ — bấm ô để sửa hoặc xuất .csv",
+    "exportCsv": "Xuất .csv",
+    "backToDoc": "Về văn bản"
+  },
+  "history": {
+    "undo": "Hoàn tác",
+    "redo": "Làm lại",
+    "limitLabel": "Số lần Ctrl+Z / Ctrl+Y",
+    "limitHint": "Thiết lập số bước lịch sử Ctrl+Z / Ctrl+Y (mặc định 5, tối đa 50). Hiện tại: {{count}} lần."
+  },
+  "cloudImport": {
+    "title": "Mở từ Google Drive hoặc URI chia sẻ",
+    "desc": "Dán liên kết chia sẻ từ Google Drive, Google Docs, Google Sheets, GitHub hoặc URI trực tiếp (.md, .tex, .docx, .pdf, .xlsx, .csv).",
+    "urlLabel": "Đường dẫn Google Drive / URI tài liệu",
+    "privateTokenToggle": "Dùng Google OAuth Access Token (cho file Drive riêng tư)",
+    "submit": "Mở Tài Liệu",
+    "loading": "Đang tải...",
+    "cancel": "Đóng",
+    "fetchFailed": "Không thể tải tài liệu từ đường dẫn này.",
+    "shareHint": "Hãy đảm bảo tệp Google Drive/Docs được chia sẻ ở chế độ 'Bất kỳ ai có đường liên kết (Người xem)' hoặc nhập OAuth Access Token."
+  },
+  "xoffice": {
+    "newMenu": "Tạo mới",
+    "newDoc": "Văn bản Khoa học Mới",
+    "newSheet": "Bảng tính Mới (Excel)",
+    "proTools": "Công cụ Pro",
+    "findReplace": "Tìm & Thay thế (Ctrl+F)",
+    "imageOcr": "Ghép Ảnh & OCR",
+    "pdfPro": "PDF Pro (Nén/Cắt/Ghép)",
+    "vault7z": "7z Vault (Mã hóa AES-256)",
+    "securityWatermark": "Bảo mật & Watermark",
+    "saveExportPro": "Lưu / Xuất Pro (Watermark)",
+    "exitZen": "Hiện Menu"
+  }
+}

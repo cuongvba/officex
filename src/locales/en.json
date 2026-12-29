@@ -1,0 +1,106 @@
+{
+  "brand": "Free Office Lite",
+  "subtitle": "Scientific LaTeX & Bilingual Studio",
+  "modes": {
+    "split": "Write & Preview",
+    "reader": "Read",
+    "translate": "LaTeX Translate",
+    "sheet": "Spreadsheet"
+  },
+  "actions": {
+    "open": "Open",
+    "openDriveUri": "Drive / URI",
+    "opening": "Opening...",
+    "sample": "Sci Sample",
+    "autoFix": "Fix LaTeX",
+    "normalizeIso": "Clean GDocs/ISO",
+    "normalizeIsoHint": "Auto-unescape Google Docs LaTeX (\\$...\\$), fix subscripts, convert CSV tables & fence Python code",
+    "export": "Export",
+    "exportDocx": "Word (.docx)",
+    "exportTex": "LaTeX (.tex)",
+    "exportMd": "Markdown (.md)",
+    "printPdf": "Print / PDF",
+    "fullStudio": "Full Studio",
+    "copy": "Copy",
+    "copied": "Copied!",
+    "applyToDoc": "Apply to Document"
+  },
+  "stats": {
+    "words": "words",
+    "formulas": "formulas",
+    "issues": "issues",
+    "clean": "LaTeX Clean",
+    "saved": "Saved"
+  },
+  "editor": {
+    "sourceHeader": "LaTeX / Markdown Source",
+    "previewHeader": "Live KaTeX Preview (click formula to copy)",
+    "placeholder": "Type Markdown or LaTeX ($...$, $$...$$, \\begin{theorem}...) or drop a .docx / .pdf / .tex file..."
+  },
+  "reader": {
+    "outline": "Outline & Equations",
+    "noOutline": "Add headings (#) or display equations ($$) to see navigation.",
+    "listen": "Listen (Math TTS)",
+    "stop": "Stop",
+    "themes": {
+      "light": "Paper",
+      "sepia": "Sepia",
+      "dark": "Night"
+    },
+    "clickHint": "Tip: Click any formula to copy its raw LaTeX."
+  },
+  "translator": {
+    "title": "Zero-Corruption LaTeX Scientific Translator",
+    "targetLang": "Target Language",
+    "style": "Translation Mode",
+    "styles": {
+      "academic": "Academic Precision",
+      "bilingual": "Paragraph-by-Paragraph Bilingual",
+      "student": "Clear Pedagogical Explanation"
+    },
+    "translateBtn": "Translate (LaTeX Shield)",
+    "translating": "Translating safely...",
+    "copyShielded": "Copy Shielded Text (0 Credit)",
+    "pasteRestore": "Restore LaTeX from Clipboard",
+    "integrity": "LaTeX Integrity",
+    "originalPane": "Original Source",
+    "translatedPane": "Translated Scientific Output",
+    "emptyHint": "Click 'Translate (LaTeX Shield)' to translate prose while locking 100% of your LaTeX formulas.",
+    "offlineNotice": "AI service unavailable. Use 'Copy Shielded Text (0 Credit)' to translate anywhere and click 'Restore LaTeX'!"
+  },
+  "sheet": {
+    "notice": "Lightweight Sheet View — click cells to edit or export .csv",
+    "exportCsv": "Export .csv",
+    "backToDoc": "Switch to Doc"
+  },
+  "history": {
+    "undo": "Undo",
+    "redo": "Redo",
+    "limitLabel": "Undo steps limit",
+    "limitHint": "Configurable Ctrl+Z / Ctrl+Y history depth (default 5, max 50). Current: {{count}} steps."
+  },
+  "cloudImport": {
+    "title": "Open from Google Drive or Shared URI",
+    "desc": "Paste a shared Google Drive, Google Docs, Google Sheets, GitHub, or direct document URL (.md, .tex, .docx, .pdf, .xlsx, .csv).",
+    "urlLabel": "Google Drive / Document URI",
+    "privateTokenToggle": "Use Google OAuth Access Token (for private Drive files)",
+    "submit": "Open Document",
+    "loading": "Fetching...",
+    "cancel": "Cancel",
+    "fetchFailed": "Unable to fetch document from this URI.",
+    "shareHint": "Make sure the Google Drive/Docs link is shared as 'Anyone with the link (Viewer)' or provide an OAuth Access Token."
+  },
+  "xoffice": {
+    "newMenu": "New document",
+    "newDoc": "New Scientific Doc",
+    "newSheet": "New Spreadsheet (XLSX)",
+    "proTools": "Pro Tools",
+    "findReplace": "Find & Replace (Ctrl+F)",
+    "imageOcr": "Image Batch & OCR",
+    "pdfPro": "PDF Pro (Compress/Split/Merge)",
+    "vault7z": "7z Vault (AES-256)",
+    "securityWatermark": "Security & Watermark",
+    "saveExportPro": "Save / Export Pro (Watermark)",
+    "exitZen": "Show Menu"
+  }
+}

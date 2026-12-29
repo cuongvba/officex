@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+.inline-math {
+  display: inline;
+  vertical-align: baseline;
+}
+.inline-math .katex {
+  font-size: var(--xoffice-math-scale, 1.04em);
+  vertical-align: baseline;
+}
+.xoffice-sync-active {
+  outline: 2px solid rgba(56, 189, 248, 0.75);
+  background-color: rgba(56, 189, 248, 0.14);
+  border-radius: 6px;
+  transition: background-color 0.25s ease, outline-color 0.25s ease;
+}
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

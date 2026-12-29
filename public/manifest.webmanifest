@@ -1,0 +1,35 @@
+{
+  "id": "/officex",
+  "name": "OfficeX — Scientific Office & SecVault",
+  "short_name": "OfficeX",
+  "description": "Standalone AI-to-Print Scientific Office: KaTeX 60fps, LaTeX Shield 13-Language Translation, DOI/BibTeX, AES-256 SecVault & Offline A4 Publishing.",
+  "start_url": "/officex",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone"],
+  "orientation": "any",
+  "background_color": "#020617",
+  "theme_color": "#0284c7",
+  "lang": "vi",
+  "categories": ["productivity", "education", "utilities"],
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Mở XOffice Khoa học",
+      "short_name": "XOffice",
+      "url": "/xoffice"
+    },
+    {
+      "name": "Mở OfficeX",
+      "short_name": "OfficeX",
+      "url": "/officex"
+    }
+  ]
+}
