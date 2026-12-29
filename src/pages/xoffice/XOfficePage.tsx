@@ -155,19 +155,7 @@ export const OfficeXStudio: React.FC = () => {
 
   useEffect(() => {
     const timer = window.setTimeout(() => setDebouncedContent(content), 120);
-    // Attach universal postMessage bridge when embedded inside external platforms (/officex/embed)
-  useEffect(() => {
-    return attachOfficeXEmbedBridge({
-      onSetContent: (nextContent, nextTitle) => {
-        if (nextTitle) setTitle(nextTitle);
-        commitContent(nextContent);
-      },
-      getSnapshot: () => ({ title, content }),
-      onOpenSecVault: () => setIsKeyVaultOpen(true),
-    });
-  }, [title, content, commitContent]);
-
-  return () => window.clearTimeout(timer);
+    return () => window.clearTimeout(timer);
   }, [content]);
 
   useEffect(() => {
@@ -177,19 +165,7 @@ export const OfficeXStudio: React.FC = () => {
         setLastSavedAt(new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }));
       } catch { /* ignore quota */ }
     }, 500);
-    // Attach universal postMessage bridge when embedded inside external platforms (/officex/embed)
-  useEffect(() => {
-    return attachOfficeXEmbedBridge({
-      onSetContent: (nextContent, nextTitle) => {
-        if (nextTitle) setTitle(nextTitle);
-        commitContent(nextContent);
-      },
-      getSnapshot: () => ({ title, content }),
-      onOpenSecVault: () => setIsKeyVaultOpen(true),
-    });
-  }, [title, content, commitContent]);
-
-  return () => window.clearTimeout(timer);
+    return () => window.clearTimeout(timer);
   }, [title, content, sheets]);
 
   useEffect(() => {
@@ -207,19 +183,7 @@ export const OfficeXStudio: React.FC = () => {
       else if (key === 'f') { e.preventDefault(); setShowFind((v) => !v); }
     };
     window.addEventListener('keydown', onKeyDown);
-    // Attach universal postMessage bridge when embedded inside external platforms (/officex/embed)
-  useEffect(() => {
-    return attachOfficeXEmbedBridge({
-      onSetContent: (nextContent, nextTitle) => {
-        if (nextTitle) setTitle(nextTitle);
-        commitContent(nextContent);
-      },
-      getSnapshot: () => ({ title, content }),
-      onOpenSecVault: () => setIsKeyVaultOpen(true),
-    });
-  }, [title, content, commitContent]);
-
-  return () => window.removeEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
   }, [undo, redo]);
 
   const stats = useMemo(() => {
